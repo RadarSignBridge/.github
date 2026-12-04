@@ -37,6 +37,6 @@ Coming soon.
 #### 👥 Team
 
 **Dr Shelly Vishwakarma** (Principal Investigator) · **[Dr Heba A. Awad](https://scholar.google.com/citations?user=A6evis0AAAAJ&hl=en)** (Research Fellow) ·
-**[Dr Kainat Yasmeen](https://scholar.google.com/citations?user=HyDPL0wAAAAJ&hl=en)** (Research Fellow) · **[Keniel Peart](https://github.com/keniel123)** (PhD Researcher)
+**[Dr Kainat Yasmeen](https://scholar.google.com/citations?user=HyDPL0wAAAAJ&hl=en)** (Research Fellow) · **[Keniel Peart](https://keniel123.github.io)** (PhD Researcher)
 
 <sub>School of Electronics and Computer Science · University of Southampton · Funded by EPSRC</sub>
